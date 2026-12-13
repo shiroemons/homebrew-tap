@@ -1,6 +1,6 @@
 cask "snip-diff" do
-  version "2026.10.1"
-  sha256 "c286960a4a0ae83d272b6b859c0ad0fd00e0a1eb6f91f9b34f8f5bc2c6ab4073"
+  version "2026.12.2"
+  sha256 "d7c800f4089de1a6f913e1a9a3b53c63d7015e03a37ca88d88af25768eb556c9"
 
   url "https://github.com/shiroemons/snip_diff/releases/download/v#{version}/SnipDiff-#{version}-universal.dmg"
   name "SnipDiff"
@@ -12,6 +12,7 @@ cask "snip-diff" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "SnipDiff.app"

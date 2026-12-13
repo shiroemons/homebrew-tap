@@ -1,6 +1,6 @@
 cask "snip-diff" do
-  version "2026.12.2"
-  sha256 "d7c800f4089de1a6f913e1a9a3b53c63d7015e03a37ca88d88af25768eb556c9"
+  version "2026.12.3"
+  sha256 "c132e20b8aeb2072ec798c3dce1bd74160d4462e7d620fd9a4c25590a489f7df"
 
   url "https://github.com/shiroemons/snip_diff/releases/download/v#{version}/SnipDiff-#{version}-universal.dmg"
   name "SnipDiff"

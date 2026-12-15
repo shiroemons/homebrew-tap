@@ -1,6 +1,6 @@
 cask "sobani" do
-  version "202611.1"
-  sha256 "8039aba953a5ae64f3c116889642663d1114bfd9ad0408af97ea08adef8f214c"
+  version "202612.0"
+  sha256 "25ba6456b958a9402d7e58750605a604c55dccdf2a50889764143ae38c8b6317"
 
   url "https://github.com/shiroemons/sobani/releases/download/v#{version}/Sobani-universal.dmg"
   name "Sobani"
@@ -16,5 +16,6 @@ cask "sobani" do
 
   zap trash: [
     "~/Library/Application Support/Sobani",
+    "~/Library/Preferences/com.shiroemons.Sobani.plist",
   ]
 end

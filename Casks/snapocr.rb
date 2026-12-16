@@ -1,6 +1,6 @@
 cask "snapocr" do
-  version "1.1.1"
-  sha256 "ac9fd77eb9ec95bb354a27b6225b58aa0098d3c317cc04ac4e03209c0a15bea1"
+  version "1.2.0"
+  sha256 "852191553c17b56182ee3d89b9264704192c76c785c931c6b77ccf423b5af5f3"
 
   url "https://github.com/shiroemons/snapocr/releases/download/v#{version}/SnapOCR.dmg"
   name "SnapOCR"
@@ -14,7 +14,7 @@ cask "snapocr" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: ">= :tahoe"
 
   app "SnapOCR.app"
 

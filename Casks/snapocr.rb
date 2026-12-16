@@ -1,6 +1,6 @@
 cask "snapocr" do
-  version "1.2.0"
-  sha256 "852191553c17b56182ee3d89b9264704192c76c785c931c6b77ccf423b5af5f3"
+  version "1.3.0"
+  sha256 "e66f008a2e8a73aef6260131049f4c93b5c78cc7534e535a38abb765736a1629"
 
   url "https://github.com/shiroemons/snapocr/releases/download/v#{version}/SnapOCR.dmg"
   name "SnapOCR"

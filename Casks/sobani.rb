@@ -1,6 +1,6 @@
 cask "sobani" do
-  version "202612.5"
-  sha256 "ccfc44ebc34e312598fa0b5c2a8285a0408d8f08c7d4fed283a54ccc5e753c20"
+  version "202612.6"
+  sha256 "86a3846a2572c9c07e5d3c57db33e5400a324def820dfff7360649dd545964be"
 
   url "https://github.com/shiroemons/sobani/releases/download/v#{version}/Sobani-universal.dmg"
   name "Sobani"
